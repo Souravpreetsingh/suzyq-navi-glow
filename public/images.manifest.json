@@ -1,0 +1,386 @@
+﻿[
+    {
+        "file":  "home-1.jpg",
+        "slug":  "home",
+        "index":  1,
+        "width":  512,
+        "height":  286,
+        "kb":  29
+    },
+    {
+        "file":  "home-2.jpg",
+        "slug":  "home",
+        "index":  2,
+        "width":  512,
+        "height":  286,
+        "kb":  31
+    },
+    {
+        "file":  "home-3.jpg",
+        "slug":  "home",
+        "index":  3,
+        "width":  512,
+        "height":  286,
+        "kb":  43
+    },
+    {
+        "file":  "home-4.jpg",
+        "slug":  "home",
+        "index":  4,
+        "width":  512,
+        "height":  286,
+        "kb":  35
+    },
+    {
+        "file":  "home-5.jpg",
+        "slug":  "home",
+        "index":  5,
+        "width":  512,
+        "height":  286,
+        "kb":  39
+    },
+    {
+        "file":  "home-6.jpg",
+        "slug":  "home",
+        "index":  6,
+        "width":  512,
+        "height":  286,
+        "kb":  38
+    },
+    {
+        "file":  "services-1.jpg",
+        "slug":  "services",
+        "index":  1,
+        "width":  512,
+        "height":  279,
+        "kb":  41
+    },
+    {
+        "file":  "services-2.jpg",
+        "slug":  "services",
+        "index":  2,
+        "width":  512,
+        "height":  286,
+        "kb":  29
+    },
+    {
+        "file":  "services-3.jpg",
+        "slug":  "services",
+        "index":  3,
+        "width":  512,
+        "height":  279,
+        "kb":  34
+    },
+    {
+        "file":  "services-4.jpg",
+        "slug":  "services",
+        "index":  4,
+        "width":  512,
+        "height":  286,
+        "kb":  40
+    },
+    {
+        "file":  "services-5.jpg",
+        "slug":  "services",
+        "index":  5,
+        "width":  512,
+        "height":  279,
+        "kb":  31
+    },
+    {
+        "file":  "services-6.jpg",
+        "slug":  "services",
+        "index":  6,
+        "width":  512,
+        "height":  279,
+        "kb":  35
+    },
+    {
+        "file":  "threading-1.jpg",
+        "slug":  "threading",
+        "index":  1,
+        "width":  512,
+        "height":  286,
+        "kb":  34
+    },
+    {
+        "file":  "waxing-1.jpg",
+        "slug":  "waxing",
+        "index":  1,
+        "width":  512,
+        "height":  279,
+        "kb":  32
+    },
+    {
+        "file":  "facial-services-1.jpg",
+        "slug":  "facial-services",
+        "index":  1,
+        "width":  512,
+        "height":  279,
+        "kb":  34
+    },
+    {
+        "file":  "manicure-pedicure-1.jpg",
+        "slug":  "manicure-pedicure",
+        "index":  1,
+        "width":  512,
+        "height":  279,
+        "kb":  33
+    },
+    {
+        "file":  "manicure-pedicure-2.jpg",
+        "slug":  "manicure-pedicure",
+        "index":  2,
+        "width":  512,
+        "height":  286,
+        "kb":  46
+    },
+    {
+        "file":  "relaxing-massage-1.jpg",
+        "slug":  "relaxing-massage",
+        "index":  1,
+        "width":  512,
+        "height":  286,
+        "kb":  31
+    },
+    {
+        "file":  "relaxing-massage-2.jpg",
+        "slug":  "relaxing-massage",
+        "index":  2,
+        "width":  512,
+        "height":  286,
+        "kb":  29
+    },
+    {
+        "file":  "hair-styling-1.jpg",
+        "slug":  "hair-styling",
+        "index":  1,
+        "width":  512,
+        "height":  286,
+        "kb":  40
+    },
+    {
+        "file":  "perming-straightening-1.jpg",
+        "slug":  "perming-straightening",
+        "index":  1,
+        "width":  512,
+        "height":  286,
+        "kb":  41
+    },
+    {
+        "file":  "perming-straightening-2.jpg",
+        "slug":  "perming-straightening",
+        "index":  2,
+        "width":  512,
+        "height":  286,
+        "kb":  23
+    },
+    {
+        "file":  "hair-colour-1.jpg",
+        "slug":  "hair-colour",
+        "index":  1,
+        "width":  512,
+        "height":  318,
+        "kb":  43
+    },
+    {
+        "file":  "hair-colour-2.jpg",
+        "slug":  "hair-colour",
+        "index":  2,
+        "width":  512,
+        "height":  286,
+        "kb":  33
+    },
+    {
+        "file":  "hair-colour-3.jpg",
+        "slug":  "hair-colour",
+        "index":  3,
+        "width":  512,
+        "height":  286,
+        "kb":  28
+    },
+    {
+        "file":  "hair-colour-4.jpg",
+        "slug":  "hair-colour",
+        "index":  4,
+        "width":  512,
+        "height":  286,
+        "kb":  39
+    },
+    {
+        "file":  "makeup-1.jpg",
+        "slug":  "makeup",
+        "index":  1,
+        "width":  512,
+        "height":  286,
+        "kb":  35
+    },
+    {
+        "file":  "makeup-2.jpg",
+        "slug":  "makeup",
+        "index":  2,
+        "width":  512,
+        "height":  425,
+        "kb":  42
+    },
+    {
+        "file":  "henna-1.jpg",
+        "slug":  "henna",
+        "index":  1,
+        "width":  512,
+        "height":  279,
+        "kb":  51
+    },
+    {
+        "file":  "henna-2.jpg",
+        "slug":  "henna",
+        "index":  2,
+        "width":  512,
+        "height":  279,
+        "kb":  44
+    },
+    {
+        "file":  "henna-3.jpg",
+        "slug":  "henna",
+        "index":  3,
+        "width":  512,
+        "height":  382,
+        "kb":  41
+    },
+    {
+        "file":  "henna-4.jpg",
+        "slug":  "henna",
+        "index":  4,
+        "width":  512,
+        "height":  318,
+        "kb":  35
+    },
+    {
+        "file":  "henna-5.jpg",
+        "slug":  "henna",
+        "index":  5,
+        "width":  512,
+        "height":  286,
+        "kb":  39
+    },
+    {
+        "file":  "ear-piercing-1.jpg",
+        "slug":  "ear-piercing",
+        "index":  1,
+        "width":  512,
+        "height":  286,
+        "kb":  35
+    },
+    {
+        "file":  "studio-1.jpg",
+        "slug":  "studio",
+        "index":  1,
+        "width":  512,
+        "height":  286,
+        "kb":  39
+    },
+    {
+        "file":  "studio-2.jpg",
+        "slug":  "studio",
+        "index":  2,
+        "width":  512,
+        "height":  279,
+        "kb":  29
+    },
+    {
+        "file":  "studio-3.jpg",
+        "slug":  "studio",
+        "index":  3,
+        "width":  512,
+        "height":  286,
+        "kb":  54
+    },
+    {
+        "file":  "gallery-1.jpg",
+        "slug":  "gallery",
+        "index":  1,
+        "width":  512,
+        "height":  279,
+        "kb":  26
+    },
+    {
+        "file":  "gallery-2.jpg",
+        "slug":  "gallery",
+        "index":  2,
+        "width":  512,
+        "height":  286,
+        "kb":  41
+    },
+    {
+        "file":  "gallery-3.jpg",
+        "slug":  "gallery",
+        "index":  3,
+        "width":  512,
+        "height":  318,
+        "kb":  38
+    },
+    {
+        "file":  "gallery-4.jpg",
+        "slug":  "gallery",
+        "index":  4,
+        "width":  512,
+        "height":  286,
+        "kb":  40
+    },
+    {
+        "file":  "gallery-5.jpg",
+        "slug":  "gallery",
+        "index":  5,
+        "width":  512,
+        "height":  286,
+        "kb":  34
+    },
+    {
+        "file":  "gallery-6.jpg",
+        "slug":  "gallery",
+        "index":  6,
+        "width":  512,
+        "height":  279,
+        "kb":  34
+    },
+    {
+        "file":  "gallery-7.jpg",
+        "slug":  "gallery",
+        "index":  7,
+        "width":  512,
+        "height":  308,
+        "kb":  7
+    },
+    {
+        "file":  "reviews-1.jpg",
+        "slug":  "reviews",
+        "index":  1,
+        "width":  512,
+        "height":  286,
+        "kb":  41
+    },
+    {
+        "file":  "visit-1.jpg",
+        "slug":  "visit",
+        "index":  1,
+        "width":  512,
+        "height":  318,
+        "kb":  48
+    },
+    {
+        "file":  "contact-1.jpg",
+        "slug":  "contact",
+        "index":  1,
+        "width":  512,
+        "height":  286,
+        "kb":  33
+    },
+    {
+        "file":  "contact-2.jpg",
+        "slug":  "contact",
+        "index":  2,
+        "width":  512,
+        "height":  279,
+        "kb":  45
+    }
+]

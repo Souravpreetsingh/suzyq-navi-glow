@@ -1,0 +1,154 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  /* The Candy palette as RGB channels: Tailwind composes them with opacity
+     modifiers (see tailwind.config.ts). `.dark` re-points the surface and text
+     tokens; the brand pinks, purples and sky blues stay the same. */
+  :root {
+    color-scheme: light;
+
+    --c-surface-variant: 242 232 242;
+    --c-on-surface-variant: 96 72 104;
+    --c-error: 229 62 62;
+    --c-surface-bright: 254 247 255;
+    --c-on-secondary-fixed-variant: 74 48 104;
+    --c-secondary-fixed: 238 220 255;
+    --c-on-error-container: 155 28 28;
+    --c-tertiary-fixed: 200 234 255;
+    --c-on-secondary-container: 46 32 64;
+    --c-on-tertiary-fixed: 0 26 51;
+    --c-on-error: 255 255 255;
+    --c-on-primary-fixed-variant: 160 32 112;
+    --c-inverse-on-surface: 254 247 255;
+    --c-tertiary-fixed-dim: 128 208 240;
+    --c-primary-fixed: 255 214 238;
+    --c-outline: 144 120 152;
+    --c-surface-container-lowest: 255 255 255;
+    --c-primary-container: 240 128 192;
+    --c-on-background: 46 26 40;
+    --c-secondary-container: 238 220 255;
+    --c-inverse-surface: 46 26 40;
+    --c-error-container: 255 232 232;
+    --c-secondary: 124 82 170;
+    --c-background: 254 247 255;
+    --c-on-primary: 255 255 255;
+    --c-surface: 254 247 255;
+    --c-on-secondary: 255 255 255;
+    --c-on-tertiary: 255 255 255;
+    --c-on-tertiary-fixed-variant: 0 85 128;
+    --c-primary-fixed-dim: 240 160 204;
+    --c-surface-container-low: 251 242 251;
+    --c-outline-variant: 220 200 224;
+    --c-inverse-primary: 240 160 204;
+    --c-surface-container-high: 242 232 242;
+    --c-on-tertiary-container: 0 51 77;
+    --c-on-primary-fixed: 61 0 40;
+    --c-on-surface: 46 26 40;
+    --c-on-secondary-fixed: 26 16 48;
+    --c-surface-container-highest: 236 226 236;
+    --c-tertiary-container: 64 192 238;
+    --c-secondary-fixed-dim: 200 168 232;
+    --c-primary: 224 64 160;
+    --c-surface-dim: 224 214 224;
+    --c-on-primary-container: 46 26 40;
+    --c-surface-container: 248 238 248;
+    --c-tertiary: 0 150 204;
+    --c-surface-tint: 224 64 160;
+  }
+
+  .dark {
+    color-scheme: dark;
+
+    --c-background: 20 13 19;
+    --c-surface: 20 13 19;
+    --c-on-background: 246 238 244;
+    --c-on-surface: 246 238 244;
+    --c-surface-variant: 58 47 56;
+    --c-on-surface-variant: 212 194 210;
+    --c-surface-bright: 58 45 55;
+    --c-surface-dim: 16 10 16;
+    --c-surface-container-lowest: 29 20 28;
+    --c-surface-container-low: 34 24 34;
+    --c-surface-container: 39 28 38;
+    --c-surface-container-high: 47 35 45;
+    --c-surface-container-highest: 56 43 54;
+    --c-outline: 165 142 166;
+    --c-outline-variant: 74 58 72;
+    --c-inverse-surface: 246 238 244;
+    --c-inverse-on-surface: 46 26 40;
+    --c-error-container: 93 25 25;
+    --c-on-error-container: 255 218 214;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-on-background font-body antialiased;
+  }
+
+  ::selection {
+    @apply bg-primary-fixed text-on-primary-fixed;
+  }
+
+  :focus-visible {
+    @apply outline-none ring-4 ring-primary/40 ring-offset-2 ring-offset-background;
+  }
+}
+
+@layer utilities {
+  .material-symbols-outlined {
+    font-variation-settings:
+      "FILL" 0,
+      "wght" 400,
+      "GRAD" 0,
+      "opsz" 24;
+    line-height: 1;
+    vertical-align: middle;
+    user-select: none;
+  }
+
+  .material-symbols-outlined.filled {
+    font-variation-settings:
+      "FILL" 1,
+      "wght" 400,
+      "GRAD" 0,
+      "opsz" 24;
+  }
+
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  /* Slow side-to-side drift for the crystal hero. */
+  @keyframes crystal-drift {
+    0%,
+    100% {
+      transform: translateX(-5%);
+    }
+    50% {
+      transform: translateX(5%);
+    }
+  }
+  .animate-crystal-drift {
+    animation: crystal-drift 14s ease-in-out infinite;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
