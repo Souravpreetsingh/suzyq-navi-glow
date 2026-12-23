@@ -1,81 +1,105 @@
 # Suzy Q's Navi Glow Salon & Spa
 
-A production-ready Next.js implementation of the Google Stitch design exports for
-**Suzy Q's Navi Glow Salon & Spa**, Brampton, Ontario.
+Website for **Suzy Q's Navi Glow Salon & Spa**, a beauty house in Bramalea,
+Brampton, Ontario offering threading, waxing, facials, nails, massage, hair,
+makeup, henna and ear piercing.
 
-**Live site:** https://suzyq-navi-glow.pages.dev/ (Cloudflare Pages)
+**Live site:** https://suzyq-navi-glow.pages.dev/
 
-The original Stitch export archive lives next to this folder and was **not modified**.
+Built with Next.js 15 (App Router), React 19, TypeScript and Tailwind CSS from
+the Google Stitch design exports, using the "Candy" theme tokens from the
+designs.
 
-## Stack
+## Highlights
 
-- Next.js 15 (App Router) + React 19
+- **20-screen marketing site** matching the Stitch exports: home, services,
+  studio, gallery, reviews, FAQ, visit/booking, contact and a custom 404.
+- **11 service detail pages** generated from a single template
+  (`app/services/[slug]/page.tsx`) driven by `content/services.ts`.
+- **Booking flow**: a booking calendar on `/visit`, plus an admin studio to
+  review, approve or decline appointments.
+- **Admin studio** at `/admin` for appointments, contact details, hours, SEO,
+  publish history, logs and users.
+- **Static export** deployed to Cloudflare Pages - no server runtime required.
+
+## Pages
+
+| Route | Screen |
+| --- | --- |
+| `/` | Home |
+| `/services` | Services landing |
+| `/services/[slug]` | 11 service detail pages (threading, waxing, facials, nails, massage, hair, perms, colour, makeup, henna, ear piercing) |
+| `/studio` | About the studio |
+| `/gallery` | Gallery |
+| `/reviews` | Customer reviews |
+| `/faq` | FAQ |
+| `/visit` | Visit & booking (booking calendar) |
+| `/contact` | Contact |
+| `/admin/*` | Admin studio (private, `noindex`) |
+| 404 | Custom not-found page |
+
+## Tech stack
+
+- Next.js 15.5 (App Router) + React 19
 - TypeScript
-- Tailwind CSS 3.4 with the exact "Candy" theme tokens from the Stitch exports
-- DM Sans via `next/font/google`; Material Symbols Outlined for icons
-- No booking forms or calendars: booking is WhatsApp and telephone only
+- Tailwind CSS 3.4 with the Stitch "Candy" theme tokens
+- DM Sans via `next/font/google`, Material Symbols for icons
+- Cloudflare Pages for hosting
 
-## Commands
+## Getting started
 
 ```bash
 npm install
 npm run dev      # http://localhost:3000
+```
+
+Production build:
+
+```bash
 npm run build
 npm start
 ```
 
-Deploy (Cloudflare Pages, project `suzyq-navi-glow`):
+## Deployment
+
+The site is deployed to Cloudflare Pages as the `suzyq-navi-glow` project:
 
 ```bash
 npm run deploy:cloudflare
 ```
 
-## Routes
+That script builds a fully static export (`NEXT_OUTPUT=export`, see
+`next.config.ts`) and uploads `out/` with Wrangler.
 
-| Route | Source screen |
-| --- | --- |
-| `/` | 01_homepage_desktop |
-| `/services` | 02_services_landing_desktop |
-| `/services/threading` … `/services/ear-piercing` | 03–13 service screens (11 routes) |
-| `/studio` | 14_our_studio_about_desktop |
-| `/gallery` | 15_gallery_desktop |
-| `/reviews` | 16_customer_reviews_desktop |
-| `/faq` | 17_faq_desktop |
-| `/visit` | 18_visit_booking_desktop |
-| `/contact` | 19_contact_desktop |
-| 404 | 20_custom_404_desktop (`app/not-found.tsx`) |
+## Admin studio
 
-Service detail pages are generated from `content/services.ts` through one
-template (`app/services/[slug]/page.tsx`).
+`/admin` is a demo CMS: there is no backend yet, so appointments and settings
+live in the browser's `localStorage` (see `lib/appointments.ts`). On first visit
+a demo admin account is seeded. To go live with real data, replace the helpers
+in `lib/appointments.ts` with API calls.
 
-## Content & decisions
+## Project structure
 
-- **Business data** lives in `content/business.ts`: address, both phone numbers,
-  hours, WhatsApp and Instagram.
-- **Booking policy:** every "Book Now" points to `/visit`, which offers WhatsApp
-  and telephone booking. No forms or fake calendars exist anywhere.
-- **Routes:** the Studio screen is served at `/studio` (the export's nav linked
-  to a never-designed `/about`), and booking is `/visit` (the 404 export linked
-  a never-designed `/book`).
-- **Service slugs** follow the requested route list. The exports' alias links
-  (`/services/facials`, `/services/mani-pedi`, `/services/massage`) were
-  normalised to the canonical slugs.
-- **Ritual count:** the export showed a "Nine" stat while the menu lists 11
-  services; the implementation shows **11** to match the service menu. Please
-  confirm.
-- **Copyright:** 2026 (the exports said 2025).
+```
+app/            Routes (public pages + /admin studio)
+components/     UI, layout and feature blocks (booking, admin shell, ...)
+content/        Business data, services, FAQs, reviews, gallery
+lib/            Appointment storage and SEO helpers
+public/         Images and assets
+scripts/        Cloudflare static-export build script
+```
 
-## Images
+## Content
 
-All 48 images were extracted from the Stitch exports into `public/images/`
-(512 px wide AI-generated placeholders from the design). They are **placeholders**:
-replace them with real, high-resolution studio photography before launch.
-Dimensions are recorded in `public/images.manifest.json`.
+Business details live in `content/business.ts` (address, phones, WhatsApp,
+Instagram, hours). Services, FAQs, reviews and gallery entries are in the other
+files under `content/`.
 
 ## Before launch
 
-- Replace placeholder imagery and add a real logo/brand asset.
-- Confirm the "Nine vs 11" rituals detail and any pricing copy.
-- Point the domain in `app/layout.tsx`, `app/sitemap.ts` and `app/robots.ts`.
-- Deployment: static export deployed to Cloudflare Pages at
-  https://suzyq-navi-glow.pages.dev/ (`npm run deploy:cloudflare`).
+- Replace the placeholder imagery in `public/images/` with real, high-resolution
+  studio photography and add a logo/brand asset.
+- Replace the demo `localStorage` CMS with a real backend.
+- Point the production domain in `app/layout.tsx`, `app/sitemap.ts` and
+  `app/robots.ts`.
+- Confirm pricing copy and the service menu count.
